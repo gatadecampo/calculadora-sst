@@ -37,6 +37,7 @@ HTML_INTERFAZ = """
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bukplay SST · Calculadora</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='10' y='4' width='44' height='56' rx='10' fill='%232F4DAA'/%3E%3Crect x='16' y='11' width='32' height='12' rx='3' fill='%23FFFFFF'/%3E%3Crect x='16' y='28' width='8' height='7' rx='2' fill='%23FFFFFF'/%3E%3Crect x='28' y='28' width='8' height='7' rx='2' fill='%23FFFFFF'/%3E%3Crect x='40' y='28' width='8' height='7' rx='2' fill='%23FFFFFF'/%3E%3Crect x='16' y='38' width='8' height='7' rx='2' fill='%23FFFFFF'/%3E%3Crect x='28' y='38' width='8' height='7' rx='2' fill='%23FFFFFF'/%3E%3Crect x='40' y='38' width='8' height='17' rx='2' fill='%23FFCA28'/%3E%3Crect x='16' y='48' width='8' height='7' rx='2' fill='%23FFFFFF'/%3E%3Crect x='28' y='48' width='8' height='7' rx='2' fill='%23FFFFFF'/%3E%3C/svg%3E">
     <style>
         /* Inyección automática de Urbanist, paleta Buk 2026 y temas claro/oscuro */
         {{ brand_css | safe }}
